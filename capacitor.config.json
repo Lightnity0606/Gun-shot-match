@@ -1,0 +1,8 @@
+{
+  "appId": "com.lightnity.gunshotmatch",
+  "appName": "余烬之间",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
