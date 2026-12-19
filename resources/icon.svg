@@ -1,27 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<defs>
- <linearGradient id="brass" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#8d4c18"/><stop offset=".22" stop-color="#e5a83c"/><stop offset=".43" stop-color="#fff0a0"/><stop offset=".65" stop-color="#bd781f"/><stop offset=".86" stop-color="#ffdb75"/><stop offset="1" stop-color="#8d4b19"/></linearGradient>
- <linearGradient id="copper" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#9b421e"/><stop offset=".38" stop-color="#f5a05e"/><stop offset=".62" stop-color="#ffd19a"/><stop offset="1" stop-color="#a64b22"/></linearGradient>
- <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe89a"/><stop offset=".5" stop-color="#b87522"/><stop offset="1" stop-color="#714019"/></linearGradient>
- <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter>
-</defs>
-<rect width="512" height="512" fill="#4A4960"/>
-<ellipse cx="252" cy="292" rx="190" ry="48" transform="rotate(-45 252 292)" fill="#171725" opacity=".4" filter="url(#shadow)"/>
-<g stroke="#492b20" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
- <!-- casing -->
- <path d="M112 383 L300 195 Q319 176 339 196 L366 223 Q386 243 366 263 L178 451 Q158 471 138 451 L112 425 Q92 405 112 383Z" fill="url(#brass)"/>
- <path d="M139 391 L315 215" fill="none" stroke="#fff0ad" stroke-width="13" opacity=".8"/>
- <path d="M159 433 L352 240" fill="none" stroke="#754414" stroke-width="10" opacity=".55"/>
- <!-- bullet shoulder and copper projectile -->
- <path d="M300 195 L354 141 Q378 117 402 141 L426 165 Q450 189 426 213 L366 263Z" fill="url(#copper)"/>
- <path d="M350 146 Q385 111 409 137 L427 155 Q403 143 384 160 L333 211 L313 191Z" fill="#ffd19a" opacity=".75" stroke="none"/>
- <!-- neck ring -->
- <path d="M289 205 L329 165 L359 195 L319 235Z" fill="url(#base)"/>
- <path d="M302 193 L342 153" fill="none" stroke="#ffe6a0" stroke-width="6"/>
- <!-- base rim -->
- <path d="M94 405 Q83 394 95 382 L119 358 Q131 346 143 358 L191 406 Q203 418 191 430 L167 454 Q155 466 143 454Z" fill="url(#base)"/>
- <path d="M105 390 L158 443" fill="none" stroke="#ffe69a" stroke-width="6"/>
- <ellipse cx="143" cy="407" rx="17" ry="31" transform="rotate(-45 143 407)" fill="#5c4b48" stroke="#3a2924" stroke-width="6"/>
- <ellipse cx="143" cy="407" rx="10" ry="23" transform="rotate(-45 143 407)" fill="#a8a0a0" stroke="#e4d7c7" stroke-width="3"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1256 1256">
+<rect width="1256" height="1256" fill="#4A4960"/>
+<path fill="#FFEA00" d="M286 666 696 266Q711 253 731 258L955 271Q984 274 986 308L999 515Q1000 537 985 553L604 841 356 602Z"/>
+<path fill="#FFAA00" d="M356 602 604 841 999 515 999 537Q999 546 985 560L603 958Q583 978 558 964L505 925 551 884 310 646Z"/>
+<path fill="#FFEA00" d="M286 666 310 646 551 884 505 925 294 719Q273 698 286 666Z"/>
+<path fill="#FFAA00" d="M205 763Q224 748 244 767L494 1009Q511 1027 493 1046Q474 1066 454 1048L205 813Q185 792 205 763Z"/>
+<path fill="#FFEA00" d="M195 781Q201 764 216 758L505 1025Q504 1046 488 1058Q470 1068 453 1050L207 814Q192 800 195 781Z"/>
+<circle cx="676" cy="352" r="27" fill="#FFFFFF"/>
+<path fill="#FFFFFF" d="M588 413Q607 394 626 414Q645 434 625 453L504 565Q484 584 465 565Q446 546 466 527Z"/>
 </svg>
